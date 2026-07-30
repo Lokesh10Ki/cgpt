@@ -1,0 +1,1556 @@
+Below is a **complete handbook TOC** designed to be the source of truth for every future chapter. I have also corrected the earlier gap so **DE-003** and **DE-004** stay in the right place.
+
+---
+
+# 📘 The Complete Data Engineering Handbook
+
+## Master Table of Contents v1.0
+
+### Goal
+
+A single handbook that takes you from **fresher → product company interview-ready → senior-level data engineer**.
+
+---
+
+# Volume 00 — Foundations
+
+**Objective:** Build the mental model before learning tools.
+
+---
+
+## Module 00.1 — Introduction to Data Engineering
+
+* DE-001 — What is Data Engineering?
+* DE-002 — Evolution of Data Engineering
+* DE-003 — Responsibilities of a Data Engineer
+* DE-004 — Data Engineering vs Data Science vs Data Analysis vs ML Engineering
+* DE-005 — Modern Data Platform
+* DE-006 — Batch vs Streaming
+* DE-007 — ETL vs ELT
+* DE-008 — OLTP vs OLAP
+* DE-009 — Data Warehouse Fundamentals
+* DE-010 — Data Lake Fundamentals
+* DE-011 — Lakehouse Architecture
+* DE-012 — Object Storage Internals
+* DE-013 — Distributed File Formats
+* DE-014 — Data Partitioning & File Layout
+* DE-015 — Spark Partitions vs Storage Partitions vs Shuffle Partitions
+* DE-016 — Distributed Computing Fundamentals
+* DE-017 — Hadoop: HDFS & MapReduce Internals
+
+---
+
+## Module 00.2 — Data Lifecycle & Governance
+
+* DE-018 — Data Lifecycle
+* DE-019 — Modern Data Stack
+* DE-020 — Metadata
+* DE-021 — Data Lineage
+* DE-022 — Data Quality Fundamentals
+* DE-023 — Data Governance Fundamentals
+* DE-024 — Security, Access Control & Compliance
+* DE-025 — Data Observability
+* DE-026 — Data Contracts
+* DE-027 — Master Data Management
+* DE-028 — Reference Data
+* DE-029 — Data Ownership & Stewardship
+* DE-030 — Data Catalogs
+
+---
+
+## Module 00.3 — Data Modeling
+
+* DE-031 — Facts
+* DE-032 — Dimensions
+* DE-033 — Grain
+* DE-034 — Surrogate Keys
+* DE-035 — Star Schema
+* DE-036 — Snowflake Schema
+* DE-037 — Slowly Changing Dimensions
+* DE-038 — Bridge Tables
+* DE-039 — Data Vault
+* DE-040 — Kimball vs Inmon
+
+---
+
+## Module 00.4 — Distributed Systems Basics
+
+* DE-041 — Horizontal Scaling
+* DE-042 — Vertical Scaling
+* DE-043 — CAP Theorem
+* DE-044 — Consistency
+* DE-045 — Availability
+* DE-046 — Partition Tolerance
+* DE-047 — Consensus
+* DE-048 — Replication
+* DE-049 — Fault Tolerance
+* DE-050 — Load Balancing
+
+---
+
+# Volume 01 — SQL Mastery
+
+**Objective:** Make SQL interview-proof and production-strong.
+
+---
+
+## Module 01.1 — SQL Basics
+
+* SQL-001 — SELECT, FROM, WHERE
+* SQL-002 — ORDER BY, LIMIT, DISTINCT
+* SQL-003 — GROUP BY, HAVING
+* SQL-004 — CASE WHEN
+* SQL-005 — NULL Handling
+* SQL-006 — String Functions
+* SQL-007 — Date & Time Functions
+* SQL-008 — Numeric Functions
+* SQL-009 — Type Casting
+* SQL-010 — Aliases
+
+## Module 01.2 — Joins & Set Logic
+
+* SQL-011 — INNER JOIN
+* SQL-012 — LEFT JOIN
+* SQL-013 — RIGHT JOIN
+* SQL-014 — FULL OUTER JOIN
+* SQL-015 — CROSS JOIN
+* SQL-016 — SELF JOIN
+* SQL-017 — Anti Join
+* SQL-018 — Semi Join
+* SQL-019 — UNION / UNION ALL
+* SQL-020 — INTERSECT / EXCEPT
+
+## Module 01.3 — Subqueries & CTEs
+
+* SQL-021 — Subqueries
+* SQL-022 — Correlated Subqueries
+* SQL-023 — CTEs
+* SQL-024 — Recursive CTEs
+* SQL-025 — Derived Tables
+* SQL-026 — EXISTS / IN
+* SQL-027 — ANY / ALL
+
+## Module 01.4 — Window Functions
+
+* SQL-028 — ROW_NUMBER
+* SQL-029 — RANK / DENSE_RANK
+* SQL-030 — LAG / LEAD
+* SQL-031 — FIRST_VALUE / LAST_VALUE
+* SQL-032 — SUM OVER
+* SQL-033 — Moving Averages
+* SQL-034 — Window Frames
+* SQL-035 — Running Totals
+
+## Module 01.5 — Advanced SQL
+
+* SQL-036 — Transactions
+* SQL-037 — ACID in SQL
+* SQL-038 — Indexes
+* SQL-039 — Execution Plans
+* SQL-040 — Query Optimization
+* SQL-041 — Normalization
+* SQL-042 — Denormalization
+* SQL-043 — Materialized Views
+* SQL-044 — Stored Procedures
+* SQL-045 — Views
+* SQL-046 — Temporary Tables
+* SQL-047 — MERGE
+* SQL-048 — Upserts
+* SQL-049 — Pagination
+* SQL-050 — SCD SQL Patterns
+
+## Module 01.6 — SQL Interview Practice
+
+* SQL-051 — Top 50 Interview Questions
+* SQL-052 — Amazon SQL Questions
+* SQL-053 — PayPal SQL Questions
+* SQL-054 — Microsoft SQL Questions
+* SQL-055 — Freshworks SQL Questions
+* SQL-056 — Leetcode SQL Patterns
+
+---
+
+# Volume 02 — Python for Data Engineering
+
+**Objective:** Python for pipelines, automation, and interviews.
+
+---
+
+## Module 02.1 — Core Python
+
+* PY-001 — Python Basics
+* PY-002 — Variables & Data Types
+* PY-003 — Lists, Tuples, Sets, Dicts
+* PY-004 — Conditionals
+* PY-005 — Loops
+* PY-006 — Functions
+* PY-007 — Scope
+* PY-008 — Error Handling
+* PY-009 — Modules & Packages
+* PY-010 — File Handling
+
+## Module 02.2 — Intermediate Python
+
+* PY-011 — OOP
+* PY-012 — Inheritance
+* PY-013 — Polymorphism
+* PY-014 — Decorators
+* PY-015 — Generators
+* PY-016 — Iterators
+* PY-017 — Context Managers
+* PY-018 — List Comprehensions
+* PY-019 — Lambdas
+* PY-020 — Regular Expressions
+
+## Module 02.3 — Production Python
+
+* PY-021 — Logging
+* PY-022 — Configuration Management
+* PY-023 — Type Hints
+* PY-024 — Virtual Environments
+* PY-025 — Testing
+* PY-026 — Unit Testing
+* PY-027 — Multiprocessing
+* PY-028 — Threading
+* PY-029 — AsyncIO
+* PY-030 — HTTP Requests & APIs
+
+## Module 02.4 — Python for Data Engineering
+
+* PY-031 — Pandas Basics
+* PY-032 — Numpy Basics
+* PY-033 — CSV / JSON / Excel Handling
+* PY-034 — API Ingestion
+* PY-035 — Batch Automation
+* PY-036 — Data Validation Scripts
+* PY-037 — CLI Tools
+* PY-038 — Packaging Data Jobs
+* PY-039 — Python Interview Problems
+* PY-040 — Leetcode for Data Engineers
+
+---
+
+# Volume 03 — Apache Spark
+
+**Objective:** Build complete Spark understanding.
+
+---
+
+## Module 03.1 — Spark Fundamentals
+
+* SPARK-001 — Apache Spark Architecture
+* SPARK-002 — Spark Application Lifecycle
+* SPARK-003 — Driver vs Executors
+* SPARK-004 — Jobs, Stages & Tasks
+* SPARK-005 — Lazy Evaluation
+* SPARK-006 — DAG Scheduler Internals
+* SPARK-007 — Transformations & Actions
+* SPARK-008 — Catalyst Optimizer Internals
+* SPARK-009 — Physical Execution Plans
+* SPARK-010 — SparkSession & SparkContext
+
+## Module 03.2 — Spark Data Abstractions
+
+* SPARK-011 — RDDs
+* SPARK-012 — DataFrames
+* SPARK-013 — Datasets
+* SPARK-014 — Schemas
+* SPARK-015 — Columns & Expressions
+* SPARK-016 — UDFs
+* SPARK-017 — Pandas UDFs
+* SPARK-018 — Broadcast Variables
+* SPARK-019 — Accumulators
+* SPARK-020 — Caching & Persistence
+
+## Module 03.3 — Spark SQL
+
+* SPARK-021 — Spark SQL Basics
+* SPARK-022 — SQL vs DataFrame API
+* SPARK-023 — Temporary Views
+* SPARK-024 — Catalog & Metadata
+* SPARK-025 — Reading Tables
+* SPARK-026 — Writing Tables
+* SPARK-027 — Save Modes
+* SPARK-028 — Table Formats
+* SPARK-029 — Table Partitioning
+* SPARK-030 — Bucketing
+
+## Module 03.4 — Structured Streaming
+
+* SPARK-031 — Structured Streaming Basics
+* SPARK-032 — Streaming Sources
+* SPARK-033 — Streaming Sinks
+* SPARK-034 — Checkpointing
+* SPARK-035 — Event Time
+* SPARK-036 — Processing Time
+* SPARK-037 — Watermarking
+* SPARK-038 — Stateful Streaming
+* SPARK-039 — Window Aggregations
+* SPARK-040 — Late Arriving Data
+
+## Module 03.5 — Spark Internals
+
+* SPARK-041 — Shuffle Internals
+* SPARK-042 — Partitioning Deep Dive
+* SPARK-043 — Repartition vs Coalesce
+* SPARK-044 — Broadcast Join
+* SPARK-045 — Sort Merge Join
+* SPARK-046 — Shuffle Hash Join
+* SPARK-047 — Skew Handling
+* SPARK-048 — Memory Management
+* SPARK-049 — Spill to Disk
+* SPARK-050 — Spark UI
+
+---
+
+# Volume 04 — Spark Performance Engineering
+
+**Objective:** Make Spark jobs fast and production-ready.
+
+---
+
+## Module 04.1 — Optimization Foundations
+
+* PERF-001 — Why Spark Jobs Slow Down
+* PERF-002 — Reading Spark UI Like a Performance Engineer
+* PERF-003 — Query Plans for Performance Tuning
+* PERF-004 — Data Skew
+* PERF-005 — Shuffle Cost
+* PERF-006 — Executor Sizing
+* PERF-007 — Driver Sizing
+* PERF-008 — Memory Tuning
+* PERF-009 — Serialization
+* PERF-010 — Serialization Formats
+
+## Module 04.2 — SQL & Plan Optimizations
+
+* PERF-011 — Predicate Pushdown
+* PERF-012 — Column Pruning
+* PERF-013 — Constant Folding
+* PERF-014 — Filter Pushdown
+* PERF-015 — Join Reordering
+* PERF-016 — Partition Pruning
+* PERF-017 — AQE
+* PERF-018 — Broadcast Tuning
+* PERF-019 — Coalesce Tuning
+* PERF-020 — Repartition Strategy
+
+## Module 04.3 — File & Storage Optimization
+
+* PERF-021 — Small File Problem
+* PERF-022 — OPTIMIZE
+* PERF-023 — Z-Ordering
+* PERF-024 — Liquid Clustering
+* PERF-025 — File Size Strategy
+* PERF-026 — Compaction
+* PERF-027 — Data Skipping
+* PERF-028 — Statistics
+* PERF-029 — Partition Design
+* PERF-030 — Vacuum & Retention
+
+## Module 04.4 — Real Production Tuning
+
+* PERF-031 — 8x Slower Spark Job
+* PERF-032 — High Shuffle Read/Write
+* PERF-033 — Executor OOM
+* PERF-034 — Driver OOM
+* PERF-035 — Long GC Pauses
+* PERF-036 — Broadcast Failure
+* PERF-037 — Skewed Join Fixes
+* PERF-038 — Stage Explosion
+* PERF-039 — Slow Write Performance
+* PERF-040 — End-to-End Tuning Playbook
+
+---
+
+# Volume 05 — Delta Lake
+
+**Objective:** Master Delta internals and Databricks table behavior.
+
+---
+
+## Module 05.1 — Delta Fundamentals
+
+* DELTA-001 — What is Delta Lake?
+* DELTA-002 — Why Delta Exists
+* DELTA-003 — _delta_log
+* DELTA-004 — ACID Transactions
+* DELTA-005 — Optimistic Concurrency Control
+* DELTA-006 — MERGE Internals
+* DELTA-007 — Time Travel
+* DELTA-008 — Schema Enforcement
+* DELTA-009 — Schema Evolution
+* DELTA-010 — Transaction History
+
+## Module 05.2 — Delta Optimization
+
+* DELTA-011 — OPTIMIZE
+* DELTA-012 — ZORDER
+* DELTA-013 — Liquid Clustering
+* DELTA-014 — Data Skipping
+* DELTA-015 — Deletion Vectors
+* DELTA-016 — VACUUM
+* DELTA-017 — Small File Compaction
+* DELTA-018 — Statistics & Metadata
+* DELTA-019 — Partitioning Strategy
+* DELTA-020 — Query Optimization
+
+## Module 05.3 — Delta in Practice
+
+* DELTA-021 — Delta on Databricks
+* DELTA-022 — Delta on Microsoft Fabric
+* DELTA-023 — Delta on Azure
+* DELTA-024 — Delta on AWS
+* DELTA-025 — Delta Interview Questions
+* DELTA-026 — Delta Production Incidents
+* DELTA-027 — Delta Hands-on Labs
+* DELTA-028 — Delta Performance Tuning
+* DELTA-029 — Delta Debugging
+* DELTA-030 — Delta Cheat Sheet
+
+---
+
+# Volume 06 — Apache Kafka
+
+**Objective:** Real-time event streaming and internals.
+
+---
+
+## Module 06.1 — Kafka Fundamentals
+
+* KAFKA-001 — What is Kafka?
+* KAFKA-002 — Why Kafka Exists
+* KAFKA-003 — Events
+* KAFKA-004 — Topics
+* KAFKA-005 — Partitions
+* KAFKA-006 — Producers
+* KAFKA-007 — Consumers
+* KAFKA-008 — Consumer Groups
+* KAFKA-009 — Offsets
+* KAFKA-010 — Brokers
+
+## Module 06.2 — Kafka Internals
+
+* KAFKA-011 — Replication
+* KAFKA-012 — ISR
+* KAFKA-013 — Leader Election
+* KAFKA-014 — ACKs
+* KAFKA-015 — Idempotent Producer
+* KAFKA-016 — Delivery Guarantees
+* KAFKA-017 — Log Retention
+* KAFKA-018 — Log Compaction
+* KAFKA-019 — Transactions
+* KAFKA-020 — Rebalancing
+
+## Module 06.3 — Kafka in Production
+
+* KAFKA-021 — Kafka Connect
+* KAFKA-022 — Schema Registry
+* KAFKA-023 — Kafka Streams
+* KAFKA-024 — Kafka vs Spark Streaming
+* KAFKA-025 — Kafka vs RabbitMQ
+* KAFKA-026 — Kafka Interview Questions
+* KAFKA-027 — Kafka Production Incidents
+* KAFKA-028 — Kafka Performance Tuning
+* KAFKA-029 — Kafka Hands-on Lab
+* KAFKA-030 — Kafka Cheat Sheet
+
+---
+
+# Volume 07 — Apache Airflow
+
+**Objective:** Orchestration and production workflow management.
+
+---
+
+## Module 07.1 — Airflow Fundamentals
+
+* AF-001 — What is Airflow?
+* AF-002 — Why Airflow Exists
+* AF-003 — DAGs
+* AF-004 — Tasks & Operators
+* AF-005 — Scheduling
+* AF-006 — Sensors
+* AF-007 — XCom
+* AF-008 — Executors
+* AF-009 — Variables & Connections
+* AF-010 — Hooks
+
+## Module 07.2 — Airflow Internals
+
+* AF-011 — Scheduler
+* AF-012 — Webserver
+* AF-013 — Metadata Database
+* AF-014 — Queues
+* AF-015 — Retries
+* AF-016 — SLA Misses
+* AF-017 — Backfill
+* AF-018 — Catchup
+* AF-019 — Task Dependencies
+* AF-020 — Dynamic DAGs
+
+## Module 07.3 — Production Airflow
+
+* AF-021 — Production Deployment
+* AF-022 — Monitoring & Alerting
+* AF-023 — Failure Recovery
+* AF-024 — Airflow on Cloud
+* AF-025 — Airflow vs Databricks Workflows
+* AF-026 — Airflow Interview Questions
+* AF-027 — Airflow Case Studies
+* AF-028 — Airflow Hands-on Lab
+* AF-029 — Airflow Performance Tuning
+* AF-030 — Airflow Cheat Sheet
+
+---
+
+# Volume 08 — Databricks
+
+**Objective:** Master the platform you’ll likely interview for.
+
+---
+
+## Module 08.1 — Databricks Core
+
+* DBX-001 — Databricks Overview
+* DBX-002 — Workspace
+* DBX-003 — Notebooks
+* DBX-004 — Clusters
+* DBX-005 — Job Clusters vs All-Purpose Clusters
+* DBX-006 — Autoscaling
+* DBX-007 — Cluster Policies
+* DBX-008 — Jobs & Workflows
+* DBX-009 — Repos
+* DBX-010 — Runtime & DBR
+
+## Module 08.2 — Databricks Governance
+
+* DBX-011 — Unity Catalog
+* DBX-012 — Metastore
+* DBX-013 — Catalogs & Schemas
+* DBX-014 — Managed vs External Tables
+* DBX-015 — External Locations
+* DBX-016 — Storage Credentials
+* DBX-017 — Volumes
+* DBX-018 — Fine-Grained Access Control
+* DBX-019 — Audit Logs
+* DBX-020 — Data Lineage
+
+## Module 08.3 — Databricks Engineering
+
+* DBX-021 — Delta Live Tables
+* DBX-022 — Auto Loader
+* DBX-023 — Lakeflow
+* DBX-024 — Photon
+* DBX-025 — Serverless Compute
+* DBX-026 — Asset Bundles
+* DBX-027 — CI/CD
+* DBX-028 — Secrets
+* DBX-029 — Monitoring
+* DBX-030 — Deployment Patterns
+
+## Module 08.4 — Databricks Advanced
+
+* DBX-031 — Databricks SQL Warehouses
+* DBX-032 — MLflow
+* DBX-033 — Model Registry
+* DBX-034 — Vector Search
+* DBX-035 — Mosaic AI
+* DBX-036 — Delta Sharing
+* DBX-037 — UniForm
+* DBX-038 — Predictive Optimization
+* DBX-039 — Production Debugging
+* DBX-040 — Databricks Interview Questions
+
+---
+
+# Volume 09 — Azure Data Engineering
+
+**Objective:** Make Azure interview-ready.
+
+---
+
+## Module 09.1 — Azure Storage & Compute
+
+* AZ-001 — Azure Overview
+* AZ-002 — Resource Groups
+* AZ-003 — Subscriptions
+* AZ-004 — ADLS Gen2
+* AZ-005 — Blob Storage
+* AZ-006 — Managed Identity
+* AZ-007 — Key Vault
+* AZ-008 — Azure Functions
+* AZ-009 — Azure SQL
+* AZ-010 — Synapse
+
+## Module 09.2 — Azure Data Platform
+
+* AZ-011 — Azure Data Factory
+* AZ-012 — Linked Services
+* AZ-013 — Datasets & Pipelines
+* AZ-014 — Triggers
+* AZ-015 — Data Flows
+* AZ-016 — Event Hubs
+* AZ-017 — Stream Analytics
+* AZ-018 — Purview
+* AZ-019 — Fabric
+* AZ-020 — OneLake
+
+## Module 09.3 — Azure Enterprise
+
+* AZ-021 — RBAC
+* AZ-022 — Private Endpoints
+* AZ-023 — Networking
+* AZ-024 — Terraform on Azure
+* AZ-025 — CI/CD on Azure
+* AZ-026 — Azure Interview Questions
+* AZ-027 — Azure Case Studies
+* AZ-028 — Azure Hands-on Labs
+* AZ-029 — Azure Production Incidents
+* AZ-030 — Azure Cheat Sheet
+
+---
+
+# Volume 10 — System Design
+
+**Objective:** Design data platforms like a senior engineer.
+
+---
+
+## Module 10.1 — Fundamentals
+
+* SYS-001 — System Design Basics
+* SYS-002 — Scalability
+* SYS-003 — Reliability
+* SYS-004 — Availability
+* SYS-005 — Latency vs Throughput
+* SYS-006 — Consistency Models
+* SYS-007 — Trade-off Thinking
+* SYS-008 — Capacity Planning
+* SYS-009 — Observability
+* SYS-010 — Multi-Tenancy
+
+## Module 10.2 — Data System Design
+
+* SYS-011 — Design a Data Warehouse
+* SYS-012 — Design a Lakehouse
+* SYS-013 — Design a Streaming Pipeline
+* SYS-014 — Design CDC Pipeline
+* SYS-015 — Design Data Quality Platform
+* SYS-016 — Design Reporting Platform
+* SYS-017 — Design Feature Store
+* SYS-018 — Design Fraud Detection Pipeline
+* SYS-019 — Design Data Catalog
+* SYS-020 — Design Governance Layer
+
+## Module 10.3 — FAANG Designs
+
+* SYS-021 — Design Amazon E-commerce Analytics
+* SYS-022 — Design PayPal Payment Analytics
+* SYS-023 — Design Microsoft Fabric Platform
+* SYS-024 — Design Netflix Event Platform
+* SYS-025 — Design Uber Ride Analytics
+* SYS-026 — Design Airbnb Host Analytics
+* SYS-027 — Design Freshworks SaaS Analytics
+* SYS-028 — Design Real-Time BI Platform
+* SYS-029 — Design Data Platform Migration
+* SYS-030 — System Design Interview Framework
+
+---
+
+# Volume 11 — Projects
+
+**Objective:** Turn your real work into interview stories.
+
+---
+
+## Project 11.1 — JMAN Reporting Platform
+
+* PRJ-001 — Project Overview
+* PRJ-002 — Business Problem
+* PRJ-003 — Data Sources
+* PRJ-004 — Architecture
+* PRJ-005 — Data Modeling
+* PRJ-006 — KPI Design
+* PRJ-007 — Power BI Layer
+* PRJ-008 — Performance Issues
+* PRJ-009 — Fixes & Improvements
+* PRJ-010 — Interview Story
+
+## Project 11.2 — Microsoft Fabric Project
+
+* PRJ-011 — Fabric Architecture
+* PRJ-012 — OneLake
+* PRJ-013 — Pipelines
+* PRJ-014 — Warehouses
+* PRJ-015 — Spark Notebooks
+* PRJ-016 — Delta Tables
+* PRJ-017 — Governance
+* PRJ-018 — Performance
+* PRJ-019 — Deployment
+* PRJ-020 — Interview Story
+
+## Project 11.3 — Other Projects
+
+* PRJ-021 — Crowleys
+* PRJ-022 — RHR
+* PRJ-023 — Splink Deduplication
+* PRJ-024 — Power BI Warehouse
+* PRJ-025 — Databricks Pipelines
+* PRJ-026 — Project Storytelling Framework
+* PRJ-027 — STAR Format for Projects
+* PRJ-028 — Handling Gaps Honestly
+* PRJ-029 — Project Comparison Table
+* PRJ-030 — Resume Bullets
+
+---
+
+# Volume 12 — Production Case Studies
+
+**Objective:** Learn from failures and incidents.
+
+---
+
+* CASE-001 — Spark Job 8x Slower
+* CASE-002 — Driver OOM
+* CASE-003 — Executor OOM
+* CASE-004 — Small File Explosion
+* CASE-005 — Skewed Join
+* CASE-006 — Broadcast Failure
+* CASE-007 — Bad Partitioning
+* CASE-008 — Duplicate Kafka Events
+* CASE-009 — Delta Merge Conflict
+* CASE-010 — Wrong Revenue KPI
+* CASE-011 — Broken Dashboard
+* CASE-012 — Failed Airflow DAG
+* CASE-013 — Late Arriving Data
+* CASE-014 — Schema Drift
+* CASE-015 — Data Swamp
+* CASE-016 — Access Control Breach
+* CASE-017 — Bad Deployment
+* CASE-018 — Slow Power BI Refresh
+* CASE-019 — Null Explosion
+* CASE-020 — Wrong Incremental Load
+
+---
+
+# Volume 13 — Behavioural Interviews
+
+**Objective:** Learn to answer like a strong product-company candidate.
+
+---
+
+## Module 13.1 — Core Behavioural
+
+* BH-001 — Tell Me About Yourself
+* BH-002 — Why Data Engineering?
+* BH-003 — Why This Company?
+* BH-004 — Strengths
+* BH-005 — Weaknesses
+* BH-006 — Failure
+* BH-007 — Conflict
+* BH-008 — Ownership
+* BH-009 — Leadership
+* BH-010 — Learning Agility
+
+## Module 13.2 — STAR Story Bank
+
+* BH-011 — Project Challenge
+* BH-012 — Production Incident
+* BH-013 — Tight Deadline
+* BH-014 — Ambiguous Requirement
+* BH-015 — Cross-Team Collaboration
+* BH-016 — Disagreement with Manager
+* BH-017 — Handling Feedback
+* BH-018 — Going Beyond Role
+* BH-019 — Improving Performance
+* BH-020 — Mistake You Made
+
+## Module 13.3 — Amazon Leadership Principles
+
+* BH-021 — Customer Obsession
+* BH-022 — Ownership
+* BH-023 — Invent and Simplify
+* BH-024 — Are Right, A Lot
+* BH-025 — Learn and Be Curious
+* BH-026 — Hire and Develop the Best
+* BH-027 — Insist on the Highest Standards
+* BH-028 — Think Big
+* BH-029 — Bias for Action
+* BH-030 — Deliver Results
+* BH-031 — Deep Dive
+* BH-032 — Frugality
+* BH-033 — Earn Trust
+* BH-034 — Have Backbone; Disagree and Commit
+* BH-035 — Dive Deep
+* BH-036 — Be a Backbone
+* BH-037 — Deliver at Scale
+* BH-038 — Handle Ambiguity
+* BH-039 — Prioritize Ruthlessly
+* BH-040 — LP Mock Interview Bank
+
+## Module 13.4 — Company-Specific Behavioural
+
+* BH-041 — Microsoft Behavioural
+* BH-042 — PayPal Behavioural
+* BH-043 — Freshworks Behavioural
+* BH-044 — Atlassian Behavioural
+* BH-045 — Walmart Behavioural
+* BH-046 — Databricks Behavioural
+* BH-047 — Visa Behavioural
+* BH-048 — JPMorgan Behavioural
+* BH-049 — HR Behavioural Strategy
+* BH-050 — Behavioural Cheat Sheet
+
+---
+
+# Volume 14 — HR Interviews
+
+**Objective:** Sound natural, confident, and hireable.
+
+---
+
+* HR-001 — Introduce Yourself
+* HR-002 — Walk Me Through Your Resume
+* HR-003 — Why Are You Leaving?
+* HR-004 — Why Did You Change Roles?
+* HR-005 — Why Are You Interested in This Job?
+* HR-006 — What Are Your Strengths?
+* HR-007 — What Are Your Weaknesses?
+* HR-008 — What Is Your Current CTC?
+* HR-009 — Expected CTC
+* HR-010 — Notice Period
+* HR-011 — Joining Date
+* HR-012 — Location Preference
+* HR-013 — Remote vs Hybrid
+* HR-014 — Team Conflict
+* HR-015 — Manager Conflict
+* HR-016 — Learning New Tools
+* HR-017 — Handling Pressure
+* HR-018 — Long-Term Career Goals
+* HR-019 — Salary Negotiation
+* HR-020 — Final HR Round Strategy
+
+---
+
+# Volume 15 — Coding
+
+**Objective:** Enough coding to pass interviews and build confidence.
+
+---
+
+## Module 15.1 — Python Coding
+
+* COD-001 — Arrays & Strings
+* COD-002 — Hash Maps
+* COD-003 — Two Pointers
+* COD-004 — Sliding Window
+* COD-005 — Recursion
+* COD-006 — Sorting
+* COD-007 — Searching
+* COD-008 — Stacks & Queues
+* COD-009 — Trees
+* COD-010 — Graphs
+
+## Module 15.2 — SQL Coding
+
+* COD-011 — SQL Logic Questions
+* COD-012 — Window Function Problems
+* COD-013 — Join Problems
+* COD-014 — Aggregation Problems
+* COD-015 — CTE Problems
+* COD-016 — Case Study Queries
+* COD-017 — ETL SQL Puzzles
+* COD-018 — Data Warehousing SQL
+* COD-019 — Analytics SQL
+* COD-020 — Mock Tests
+
+## Module 15.3 — Spark Coding
+
+* COD-021 — PySpark Basics
+* COD-022 — Transformations
+* COD-023 — Actions
+* COD-024 — Joins
+* COD-025 — Aggregations
+* COD-026 — Window Functions
+* COD-027 — UDFs
+* COD-028 — Partitioning
+* COD-029 — Performance
+* COD-030 — End-to-End Mini Projects
+
+---
+
+# Suggested Handbook Flow
+
+If you want the handbook to feel clean and non-repetitive, the order should be:
+
+1. Foundations
+2. SQL
+3. Python
+4. Spark
+5. Spark Performance
+6. Delta Lake
+7. Kafka
+8. Airflow
+9. Databricks
+10. Azure
+11. System Design
+12. Projects
+13. Production Case Studies
+14. Behavioural
+15. HR
+16. Coding
+
+---
+
+# Best way to use this in a new chat
+
+Paste only this at the start:
+
+```text
+MASTER HANDBOOK SPECIFICATION v1.0
+Use the TOC exactly as defined.
+Continue from the next missing concept in numeric order.
+Follow the standard concept template.
+Avoid repetition.
+Write in professional handbook style.
+```
+# 📘 MASTER HANDBOOK SPECIFICATION v1.0
+
+# The Complete Data Engineering Handbook
+
+## From Fresher to Senior Data Engineer
+
+### Designed for Product Companies
+
+**Target Companies**
+
+Amazon • Microsoft • Databricks • PayPal • Freshworks • Atlassian • Walmart Global Tech • Visa • JPMorgan Chase • Adobe • Uber • Airbnb • Flipkart • Swiggy • Razorpay
+
+---
+
+# Purpose
+
+This handbook is intended to become a complete curriculum for becoming a production-ready Data Engineer capable of clearing interviews at leading product companies while also serving as a long-term technical reference throughout an engineering career.
+
+It is not a collection of interview notes.
+
+It is written as a professional engineering handbook similar in quality to O'Reilly or Manning publications.
+
+---
+
+# Design Goals
+
+The handbook follows these principles.
+
+## 1. Zero Duplication
+
+A concept is explained only once in depth.
+
+Future chapters reference earlier concepts instead of repeating them.
+
+---
+
+## 2. First Principles
+
+Every topic begins with the historical problem that motivated its existence before introducing the solution.
+
+---
+
+## 3. Layered Learning
+
+Every concept progresses through the following levels:
+
+* Foundation
+* Theory
+* Internals
+* Production
+* Performance
+* Troubleshooting
+* Interview
+* Hands-on
+
+---
+
+## 4. Interview Ready
+
+Every chapter contains answers suitable for:
+
+* Fresher
+* Mid-Level Engineer
+* Senior Engineer
+* Staff Engineer
+
+The explanations should sound like natural conversations with interviewers rather than memorized textbook definitions.
+
+---
+
+## 5. Production First
+
+Whenever applicable, examples should include:
+
+* Databricks
+* Azure
+* AWS
+* Microsoft Fabric
+* Apache Spark
+* Delta Lake
+* Apache Kafka
+* Apache Airflow
+* SQL
+* Python
+* JMAN Reporting Platform
+* Crowleys
+* RHR
+* Splink Entity Resolution
+* Power BI Warehouse
+
+---
+
+## 6. Knowledge Graph
+
+Every concept specifies:
+
+Prerequisites
+
+Future Concepts
+
+Related Concepts
+
+This creates dependencies instead of isolated notes.
+
+---
+
+# Handbook Volumes
+
+## Volume 00
+
+Foundations
+
+(DE-001 onwards)
+
+---
+
+## Volume 01
+
+SQL Mastery
+
+(SQL-001 onwards)
+
+---
+
+## Volume 02
+
+Python for Data Engineering
+
+(PY-001 onwards)
+
+---
+
+## Volume 03
+
+Apache Spark
+
+(SPARK-001 onwards)
+
+---
+
+## Volume 04
+
+Spark Performance Engineering
+
+(PERF-001 onwards)
+
+---
+
+## Volume 05
+
+Delta Lake
+
+(DELTA-001 onwards)
+
+---
+
+## Volume 06
+
+Apache Kafka
+
+(KAFKA-001 onwards)
+
+---
+
+## Volume 07
+
+Apache Airflow
+
+(AF-001 onwards)
+
+---
+
+## Volume 08
+
+Databricks
+
+(DBX-001 onwards)
+
+---
+
+## Volume 09
+
+Azure Data Engineering
+
+(AZ-001 onwards)
+
+---
+
+## Volume 10
+
+System Design
+
+(SYS-001 onwards)
+
+---
+
+## Volume 11
+
+Projects
+
+(PRJ-001 onwards)
+
+---
+
+## Volume 12
+
+Production Case Studies
+
+(CASE-001 onwards)
+
+---
+
+## Volume 13
+
+Behavioural Interviews
+
+(BH-001 onwards)
+
+---
+
+## Volume 14
+
+HR Interviews
+
+(HR-001 onwards)
+
+---
+
+## Volume 15
+
+Coding
+
+(COD-001 onwards)
+
+---
+
+# Naming Convention
+
+Every concept has a permanent identifier.
+
+Examples
+
+DE-001
+
+SQL-025
+
+PY-014
+
+SPARK-037
+
+PERF-018
+
+DELTA-009
+
+DBX-015
+
+These identifiers never change.
+
+They should always be referenced throughout the handbook.
+
+---
+
+# Standard Chapter Template
+
+Every chapter follows exactly the same structure.
+
+---
+
+## Chapter Metadata
+
+Concept ID
+
+Volume
+
+Module
+
+Concept Name
+
+Difficulty
+
+Interview Frequency
+
+Estimated Reading Time
+
+Estimated Revision Time
+
+Prerequisites
+
+Future Concepts
+
+Related Concepts
+
+---
+
+## 1. Overview
+
+---
+
+## 2. Why Was It Introduced?
+
+Historical problem
+
+---
+
+## 3. Theory
+
+Complete conceptual explanation
+
+---
+
+## 4. Internal Architecture
+
+How it works internally
+
+---
+
+## 5. Lifecycle
+
+Step-by-step execution
+
+---
+
+## 6. Components
+
+Detailed explanation of every component
+
+---
+
+## 7. Visual Architecture
+
+ASCII diagrams
+
+Execution flow
+
+Architecture diagrams
+
+Data flow diagrams
+
+---
+
+## 8. Production Examples
+
+Databricks
+
+Azure
+
+AWS
+
+Microsoft Fabric
+
+Personal Project
+
+---
+
+## 9. Whiteboard Interview
+
+How to draw it
+
+How to explain it
+
+---
+
+## 10. Interview Answers
+
+### Fresher
+
+Approximately 2 minutes
+
+### Mid-Level Engineer
+
+Approximately 5 minutes
+
+### Senior Engineer
+
+Approximately 10 minutes
+
+### Staff Engineer
+
+Approximately 15 minutes
+
+---
+
+## 11. Hands-on Lab
+
+Complete implementation
+
+Code
+
+Expected output
+
+Explanation
+
+---
+
+## 12. Performance Engineering
+
+Optimization
+
+Best practices
+
+Trade-offs
+
+---
+
+## 13. Debugging
+
+Typical production issues
+
+Logs
+
+Diagnosis
+
+Resolution
+
+---
+
+## 14. Common Mistakes
+
+Top mistakes made by engineers
+
+---
+
+## 15. Production Incident
+
+Real-world production case study
+
+Root cause
+
+Resolution
+
+Lessons learned
+
+---
+
+## 16. Interview Follow-up Questions
+
+Progressively deeper questions
+
+---
+
+## 17. Rapid Fire
+
+20–30 quick questions
+
+---
+
+## 18. Cheat Sheet
+
+One-page revision
+
+---
+
+## 19. FAANG Notes
+
+Amazon perspective
+
+Microsoft perspective
+
+Databricks perspective
+
+PayPal perspective
+
+Freshworks perspective
+
+---
+
+## 20. Further Reading
+
+Links to prerequisite concepts
+
+Links to dependent concepts
+
+---
+
+# Writing Style Rules
+
+Always explain from first principles.
+
+Never assume prior knowledge beyond listed prerequisites.
+
+Never repeat theory already covered elsewhere.
+
+Reference previous concepts instead.
+
+Use professional paragraphs.
+
+Avoid one-word-per-line formatting.
+
+Use tables only when they improve clarity.
+
+Use architecture diagrams whenever useful.
+
+Use production terminology.
+
+Every explanation should answer:
+
+"What problem does this solve?"
+
+Every production section should answer:
+
+"Where would I actually use this?"
+
+Every interview section should answer:
+
+"How would I explain this verbally?"
+
+---
+
+# Interview Philosophy
+
+Every concept should prepare the reader for:
+
+Knowledge questions
+
+Scenario-based questions
+
+Production troubleshooting
+
+Whiteboard sessions
+
+Architecture interviews
+
+Follow-up questions
+
+Cross-topic questions
+
+---
+
+# Progress Tracker
+
+This section is updated after every completed chapter.
+
+Current Volume:
+
+Current Module:
+
+Current Concept:
+
+Last Completed Concept:
+
+Completed Concepts:
+
+Pending Concepts:
+
+Completion Percentage:
+
+Next Concept:
+
+Example
+
+Current Volume
+
+Volume 00
+
+Current Module
+
+Module 00.1
+
+Last Completed
+
+DE-003
+
+Current
+
+DE-004
+
+Next
+
+DE-005
+
+---
+
+# Continuation Commands
+
+The following commands are reserved.
+
+NEXT
+
+Continue from the next incomplete concept.
+
+NEXT 5
+
+Generate the next five concepts.
+
+CONTINUE DE-025
+
+Resume from the specified concept.
+
+REWRITE SPARK-018
+
+Rewrite the chapter completely.
+
+EXPAND DELTA-013
+
+Increase technical depth.
+
+INTERVIEW SPARK-020
+
+Generate only interview content.
+
+CHEATSHEET SQL-042
+
+Generate only the cheat sheet.
+
+LAB DBX-021
+
+Generate only the hands-on lab.
+
+CASE PERF-014
+
+Generate only the production incident.
+
+---
+
+# Completion Rules
+
+A chapter is considered complete only if every section of the standard chapter template has been fully written.
+
+No placeholders are permitted.
+
+No "to be added later" sections are permitted.
+
+Every completed chapter should be self-contained.
+
+---
+
+# Master Rule
+
+The handbook must always continue from the Progress Tracker.
+
+Never infer the next chapter from recent conversation context.
+
+Never skip concepts.
+
+Never renumber concepts.
+
+Never duplicate concepts.
+
+Always treat this document as the single source of truth for the entire handbook.
